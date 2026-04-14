@@ -1,0 +1,20 @@
+# python
+__pycache__/
+*.pyc
+
+# pyinstaller
+build/
+dist/
+*.spec
+
+# exe
+*.exe
+
+# 로그
+*.log
+
+# 환경파일
+*.env
+
+# 인증파일 (중요🔥)
+*.json
